@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Elephants only sleep for two hours each day.❞</i>
+<i>❝Stack Overflow launched in 2008, built by Jeff Atwood and Joel Spolsky to replace paywalled developer Q&amp;A forums.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
