@@ -3,11 +3,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=40&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=%F0%9F%85%B6%F0%9F%86%81%F0%9F%85%B4%F0%9F%85%B4%F0%9F%86%83%F0%9F%85%B8%F0%9F%85%BD%F0%9F%85%B6%F0%9F%86%82;SHAYAN+AKHTAR;JAVA+%26+PYTHON+DEVELOPER;DATA+%26+ML+ENGINEERING;BUILDING+PRACTICAL+SOLUTIONS" alt="Shayan Akhtar typing SVG">
 </p>
 
-<!--🖼️HERO GIF-->
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" height="240" width="370" alt="Coding animation">
-</p>
-
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%" alt="Rainbow divider">
 
@@ -408,31 +403,18 @@ Here you can play Connect4. Just click a number under the grid to move. It's <!-
 </table>
 </div>
 
-<!--📏LINE-->
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%" alt="Rainbow divider">
-
-<!--🎨THEMEMODE-->
-<h4 align="left">
-╔═&nbsp;&nbsp;👀 𝕐&nbsp;𝕆&nbsp;𝕌&nbsp;ℝ&nbsp;&nbsp;𝕋&nbsp;ℍ&nbsp;𝔼&nbsp;𝕄&nbsp;𝔼&nbsp;&nbsp;𝕄&nbsp;𝕆&nbsp;𝔻&nbsp;𝔼 👀
-<br>
-╚═════ &nbsp;𝐈𝐓'𝐒 [𝐃𝐀𝐑𝐊⚫](https://github.com/settings/appearance#gh-dark-mode-only)[𝐁𝐑𝐈𝐆𝐇𝐓⚪](https://github.com/settings/appearance#gh-light-mode-only) 𝐈𝐍 𝐇𝐄𝐑𝐄...
-</h4>
-
-<!--🦶FOOTER-->
-<img src="images/footer.svg" width="100%" alt="Animated rainbow wave footer">
-
-<!--⚽️ACTIVITY-->
-<!--RECENT_ACTIVITY:start-->
-<!--RECENT_ACTIVITY:end-->
-<p align="right">
-<!--RECENT_ACTIVITY:last_update-->
-<i>Last refresh</i> : <b>Waiting for first GitHub Action run</b>
-<!--RECENT_ACTIVITY:last_update_end-->
-</p>
-
 <!--🤝CONTRIBUTOR IMAGE-->
 <br><p align="center">
   <a href="https://github.com/shayan-codes-405/shayan-codes-405/graphs/contributors">
     <img src="https://contrib.rocks/image?repo=shayan-codes-405/shayan-codes-405&anon=true" alt="Contributors">
   </a>
+</p>
+
+<!--⚽️ACTIVITY-->
+<!--RECENT_ACTIVITY:start-->
+<!--RECENT_ACTIVITY:end-->
+
+<!--🦶FOOTER-->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0F172A,50:38BDF8,100:22C55E" width="100%" alt="Footer wave">
 </p>
