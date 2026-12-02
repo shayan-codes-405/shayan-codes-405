@@ -1,6 +1,6 @@
 <!--💬GREETINGSTITLE / 🌐WEBSITE: https://github.com/denvercoder1/readme-typing-svg -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=40&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=%F0%9F%85%B6%F0%9F%86%81%F0%9F%85%B4%F0%9F%85%B4%F0%9F%86%83%F0%9F%85%B8%F0%9F%85%BD%F0%9F%85%B6%F0%9F%86%82;SHAYAN+AKHTAR;JAVA+%26+PYTHON+DEVELOPER;DATA+%26+ML+ENGINEERING;BUILDING+PRACTICAL+SOLUTIONS" alt="Shayan Akhtar typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=40&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=%F0%9F%85%B6%F0%9F%86%81%F0%9F%85%B4%F0%9F%85%B4%F0%9F%86%83%F0%9F%85%B8%F0%9F%85%BD%F0%9F%85%B6%F0%9F%86%82;GOOD+MORNING;GOOD+AFTERNOON;GOOD+EVENING;WELCOME!" alt="Greetings typing SVG">
 </p>
 
 <!--📏LINE-->
