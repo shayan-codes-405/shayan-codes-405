@@ -201,8 +201,9 @@ if __name__ == '__main__':
         traceback.print_exc()
         with open('data2/settings.yaml', 'r') as settings_file:
             settings = yaml.load(settings_file, Loader=yaml.FullLoader)
-        os.rename("README.md", "OldReadMe/FAULTYREADME.md")
-        os.rename("OldReadMe/FALLBACKREADME.md", "README.md")
+        if os.path.exists("OldReadMe/FALLBACKREADME.md"):
+            os.rename("README.md", "OldReadMe/FAULTYREADME.md")
+            os.rename("OldReadMe/FALLBACKREADME.md", "README.md")
 
 
         if not os.path.exists("./.github/_workflows"):
