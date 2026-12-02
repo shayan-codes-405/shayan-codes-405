@@ -8,6 +8,13 @@
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%" alt="Rainbow divider">
 
+<!--🎵SPOTIFY / 🌐WEBSITE: https://github.com/kittinan/spotify-github-profile -->
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=vdB-8eLEW8g">
+    <img src="images/spotify.svg" height="130" width="320" alt="Now playing on Spotify">
+  </a>
+</p>
+
 <!--🖼️SVG BANNER-->
 <p align="center">
   <img src="images/banner.svg" width="600" alt="Shayan Codes Banner">
@@ -60,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Around 50% of all Wikipedia vandalism is caught by a single computer program with more than 90% accuracy.❞</i>
+<i>❝Elephants only sleep for two hours each day.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
