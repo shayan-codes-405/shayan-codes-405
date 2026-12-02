@@ -1,7 +1,9 @@
 <!--💬GREETINGSTITLE / 🌐WEBSITE: https://github.com/denvercoder1/readme-typing-svg -->
+<!-- GREETING:start -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=40&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=%F0%9F%85%B6%F0%9F%86%81%F0%9F%85%B4%F0%9F%85%B4%F0%9F%86%83%F0%9F%85%B8%F0%9F%85%BD%F0%9F%85%B6%F0%9F%86%82;GOOD+MORNING;GOOD+AFTERNOON;GOOD+EVENING;WELCOME!" alt="Greetings typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=40&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=GOOD+AFTERNOON" alt="GOOD AFTERNOON">
 </p>
+<!-- GREETING:end -->
 
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%" alt="Rainbow divider">
