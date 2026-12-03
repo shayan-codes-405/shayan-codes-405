@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Stack Overflow launched in 2008, built by Jeff Atwood and Joel Spolsky to replace paywalled developer Q&amp;A forums.❞</i>
+<i>❝The first computer mouse, invented by Douglas Engelbart in 1964, had a wooden shell and two metal wheels.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
