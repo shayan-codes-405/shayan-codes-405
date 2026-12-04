@@ -1,7 +1,7 @@
 <!--💬GREETINGSTITLE / 🌐WEBSITE: https://github.com/denvercoder1/readme-typing-svg -->
 <!-- GREETING:start -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=40&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=GOOD+NIGHT" alt="GOOD NIGHT">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=40&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=GOOD+AFTERNOON" alt="GOOD AFTERNOON">
 </p>
 <!-- GREETING:end -->
 
