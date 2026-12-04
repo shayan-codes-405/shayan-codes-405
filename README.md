@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The first computer mouse, invented by Douglas Engelbart in 1964, had a wooden shell and two metal wheels.❞</i>
+<i>❝NASA's Apollo 11 guidance computer had roughly 72 KB of read-only memory and 4 KB of RAM.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
