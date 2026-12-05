@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝NASA's Apollo 11 guidance computer had roughly 72 KB of read-only memory and 4 KB of RAM.❞</i>
+<i>❝The first electronic digital computer, ENIAC, weighed 27 tons and used nearly 18,000 vacuum tubes.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
