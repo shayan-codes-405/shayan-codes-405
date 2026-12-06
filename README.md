@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Machine learning models like random forests combine hundreds of decision trees to reduce overfitting and improve accuracy.❞</i>
+<i>❝The first webcam was set up at Cambridge University in 1991 just to monitor whether the Trojan Room coffee pot was full.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
