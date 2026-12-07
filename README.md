@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The first webcam was set up at Cambridge University in 1991 just to monitor whether the Trojan Room coffee pot was full.❞</i>
+<i>❝The QWERTY keyboard layout was designed in the 1870s to prevent mechanical typewriter arms from jamming.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
