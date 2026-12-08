@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The first website ever published went live at CERN on August 6, 1991, created by Tim Berners-Lee.❞</i>
+<i>❝SQL was originally developed at IBM in the 1970s under the name SEQUEL (Structured English Query Language).❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
