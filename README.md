@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The QWERTY keyboard layout was designed in the 1870s to prevent mechanical typewriter arms from jamming.❞</i>
+<i>❝The first website ever published went live at CERN on August 6, 1991, created by Tim Berners-Lee.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
