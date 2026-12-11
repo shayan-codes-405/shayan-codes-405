@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Machine learning models like random forests combine hundreds of decision trees to reduce overfitting and improve accuracy.❞</i>
+<i>❝The PNG image format was created in 1995 as a patent-free replacement for GIF after Unisys enforced LZW patents.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
