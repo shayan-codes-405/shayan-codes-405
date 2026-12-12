@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The PNG image format was created in 1995 as a patent-free replacement for GIF after Unisys enforced LZW patents.❞</i>
+<i>❝In C and C++, array indexing starts at 0 because an index originally represented a memory offset from the base pointer.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
