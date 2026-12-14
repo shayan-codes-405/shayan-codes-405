@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The first website ever published went live at CERN on August 6, 1991, created by Tim Berners-Lee.❞</i>
+<i>❝HTTP status code 418 is officially defined as 'I'm a teapot' from an April Fools' RFC in 1998.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
