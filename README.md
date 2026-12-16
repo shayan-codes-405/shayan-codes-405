@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝SQL was originally developed at IBM in the 1970s under the name SEQUEL (Structured English Query Language).❞</i>
+<i>❝A single bit flip from cosmic radiation can cause silent hardware errors, which is why servers use ECC memory.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
