@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝JavaScript was created by Brendan Eich in just 10 days in May 1995 while working at Netscape.❞</i>
+<i>❝SQL was originally developed at IBM in the 1970s under the name SEQUEL (Structured English Query Language).❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
