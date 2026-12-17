@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝A single Google search uses computing power across thousands of servers in milliseconds to rank billions of pages.❞</i>
+<i>❝Git was created by Linus Torvalds in 2005 in just about two weeks to manage Linux kernel development.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
