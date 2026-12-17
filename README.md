@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝A single bit flip from cosmic radiation can cause silent hardware errors, which is why servers use ECC memory.❞</i>
+<i>❝A single Google search uses computing power across thousands of servers in milliseconds to rank billions of pages.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
