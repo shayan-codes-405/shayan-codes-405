@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Git was created by Linus Torvalds in 2005 in just about two weeks to manage Linux kernel development.❞</i>
+<i>❝UNIX timestamps count the number of seconds elapsed since January 1, 1970 (00:00:00 UTC), known as the Unix epoch.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
