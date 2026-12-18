@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝UNIX timestamps count the number of seconds elapsed since January 1, 1970 (00:00:00 UTC), known as the Unix epoch.❞</i>
+<i>❝JavaScript was created by Brendan Eich in just 10 days in May 1995 while working at Netscape.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
