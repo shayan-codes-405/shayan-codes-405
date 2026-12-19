@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝JavaScript was created by Brendan Eich in just 10 days in May 1995 while working at Netscape.❞</i>
+<i>❝Git was created by Linus Torvalds in 2005 in just about two weeks to manage Linux kernel development.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
