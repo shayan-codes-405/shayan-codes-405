@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Git was created by Linus Torvalds in 2005 in just about two weeks to manage Linux kernel development.❞</i>
+<i>❝In 1979, the first commercial microprocessor hard disk at 5 MB cost thousands of dollars—today a microSD card holds 1 TB+.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
