@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝In 1979, the first commercial microprocessor hard disk at 5 MB cost thousands of dollars—today a microSD card holds 1 TB+.❞</i>
+<i>❝The Firefox logo is actually a red panda, not a fox.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
