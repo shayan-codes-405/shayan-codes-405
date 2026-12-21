@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝HTTP status code 418 is officially defined as 'I'm a teapot' from an April Fools' RFC in 1998.❞</i>
+<i>❝In 1999, PayPal was voted one of the 10 worst business ideas of the year before becoming a global payments giant.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
