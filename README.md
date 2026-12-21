@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The PNG image format was created in 1995 as a patent-free replacement for GIF after Unisys enforced LZW patents.❞</i>
+<i>❝HTTP status code 418 is officially defined as 'I'm a teapot' from an April Fools' RFC in 1998.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
