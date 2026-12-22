@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝UNIX timestamps count the number of seconds elapsed since January 1, 1970 (00:00:00 UTC), known as the Unix epoch.❞</i>
+<i>❝The Firefox logo is actually a red panda, not a fox.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
