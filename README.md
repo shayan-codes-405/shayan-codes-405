@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝In 1999, PayPal was voted one of the 10 worst business ideas of the year before becoming a global payments giant.❞</i>
+<i>❝UNIX timestamps count the number of seconds elapsed since January 1, 1970 (00:00:00 UTC), known as the Unix epoch.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
