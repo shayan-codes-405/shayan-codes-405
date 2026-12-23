@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The Firefox logo is actually a red panda, not a fox.❞</i>
+<i>❝Email existed before the World Wide Web—Ray Tomlinson sent the first networked email in 1971 and introduced the @ symbol.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
