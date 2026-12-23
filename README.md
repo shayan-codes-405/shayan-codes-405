@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Email existed before the World Wide Web—Ray Tomlinson sent the first networked email in 1971 and introduced the @ symbol.❞</i>
+<i>❝Over 90% of the world's supercomputers and most cloud servers run on Linux.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
