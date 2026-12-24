@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Over 90% of the world's supercomputers and most cloud servers run on Linux.❞</i>
+<i>❝In 1999, PayPal was voted one of the 10 worst business ideas of the year before becoming a global payments giant.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
