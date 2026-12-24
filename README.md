@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝In 1999, PayPal was voted one of the 10 worst business ideas of the year before becoming a global payments giant.❞</i>
+<i>❝In C and C++, array indexing starts at 0 because an index originally represented a memory offset from the base pointer.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
