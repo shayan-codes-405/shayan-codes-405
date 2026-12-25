@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The first computer mouse, invented by Douglas Engelbart in 1964, had a wooden shell and two metal wheels.❞</i>
+<i>❝The first 1 GB hard drive, the IBM 3380 released in 1980, weighed about 550 pounds (250 kg) and cost $40,000.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
