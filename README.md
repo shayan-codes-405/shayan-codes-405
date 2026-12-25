@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝In C and C++, array indexing starts at 0 because an index originally represented a memory offset from the base pointer.❞</i>
+<i>❝The first computer mouse, invented by Douglas Engelbart in 1964, had a wooden shell and two metal wheels.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
