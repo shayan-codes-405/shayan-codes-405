@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The first 1 GB hard drive, the IBM 3380 released in 1980, weighed about 550 pounds (250 kg) and cost $40,000.❞</i>
+<i>❝The first computer bug was an actual moth found trapped inside a Harvard Mark II relay in 1947.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
