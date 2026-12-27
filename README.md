@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Docker containers share the host OS kernel instead of booting a full guest OS, making them far lighter than traditional VMs.❞</i>
+<i>❝The first computer bug was an actual moth found trapped inside a Harvard Mark II relay in 1947.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
