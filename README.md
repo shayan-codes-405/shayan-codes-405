@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The first computer bug was an actual moth found trapped inside a Harvard Mark II relay in 1947.❞</i>
+<i>❝A single bit flip from cosmic radiation can cause silent hardware errors, which is why servers use ECC memory.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
