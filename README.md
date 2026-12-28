@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The term 'artificial intelligence' was coined at the Dartmouth Conference in 1956 by John McCarthy.❞</i>
+<i>❝Python was named after the British comedy group Monty Python, not the snake.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
