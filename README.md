@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝Python was named after the British comedy group Monty Python, not the snake.❞</i>
+<i>❝The Firefox logo is actually a red panda, not a fox.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
