@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The Firefox logo is actually a red panda, not a fox.❞</i>
+<i>❝Bluetooth is named after Harald 'Bluetooth' Gormsson, a 10th-century Danish king who united tribes across Scandinavia.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
