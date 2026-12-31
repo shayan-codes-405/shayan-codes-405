@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝The first computer bug was an actual moth found trapped inside a Harvard Mark II relay in 1947.❞</i>
+<i>❝JavaScript was created by Brendan Eich in just 10 days in May 1995 while working at Netscape.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
