@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝JavaScript was created by Brendan Eich in just 10 days in May 1995 while working at Netscape.❞</i>
+<i>❝In 1979, the first commercial microprocessor hard disk at 5 MB cost thousands of dollars—today a microSD card holds 1 TB+.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
