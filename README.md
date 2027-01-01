@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝In C and C++, array indexing starts at 0 because an index originally represented a memory offset from the base pointer.❞</i>
+<i>❝HTTP status code 418 is officially defined as 'I'm a teapot' from an April Fools' RFC in 1998.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
