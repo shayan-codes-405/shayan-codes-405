@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝In 1979, the first commercial microprocessor hard disk at 5 MB cost thousands of dollars—today a microSD card holds 1 TB+.❞</i>
+<i>❝In C and C++, array indexing starts at 0 because an index originally represented a memory offset from the base pointer.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
