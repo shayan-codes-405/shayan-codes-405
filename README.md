@@ -67,7 +67,7 @@
 
 <b>FUN FACT EVERYDAY 🤔 :</b>
 <!--STARTS_HERE_QUOTE_README-->
-<i>❝HTTP status code 418 is officially defined as 'I'm a teapot' from an April Fools' RFC in 1998.❞</i>
+<i>❝The QWERTY keyboard layout was designed in the 1870s to prevent mechanical typewriter arms from jamming.❞</i>
 <!--ENDS_HERE_QUOTE_README-->
 
 </p>
